@@ -1,7 +1,7 @@
 # Foldable Adjustable Laptop Stand
 
 A 3D CAD project designed using **Autodesk Fusion 360**. The aim of this project is to create a compact, foldable and adjustable laptop stand that provides proper support while keeping the design lightweight and easy to carry.
-
+Printables:- https://www.printables.com/model/1958500-adjustable_laptop_stand
 ## About the Project
 
 This laptop stand features a folding mechanical structure with adjustable support arms. The design uses two base rails, inclined laptop support arms, rear support legs and connecting links to hold the laptop at a comfortable angle.
